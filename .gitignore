@@ -1,0 +1,26 @@
+# Binary
+upman
+upman.exe
+
+# Database
+*.db
+*.db-wal
+*.db-shm
+
+# Build artifacts
+dist/
+coverage.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+UPMAN_SPEC.md
+.claude/

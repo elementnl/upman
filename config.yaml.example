@@ -1,0 +1,36 @@
+checks:
+  - name: My Website
+    url: https://example.com
+    interval: 1m
+    timeout: 10s
+
+  - name: API Endpoint
+    url: https://api.example.com/health
+    method: GET
+    interval: 30s
+    expect:
+      status: 200
+      body_contains: "ok"
+
+  - name: Database
+    type: tcp
+    host: db.example.com:5432
+    interval: 1m
+    timeout: 5s
+
+alerts:
+  - type: webhook
+    url: https://discord.com/api/webhooks/YOUR_WEBHOOK_URL
+    after: 1
+
+server:
+  port: 8080
+  host: 0.0.0.0
+
+storage:
+  path: upman.db
+  retention: 30d
+
+log:
+  level: info
+  format: text
